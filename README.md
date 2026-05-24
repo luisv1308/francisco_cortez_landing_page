@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Landing — Francisco Cortez
 
-## Getting Started
+Landing page profesional para **Francisco Rene Cortez Vaquerano**, abogado penalista y notario, y **Cortez Vaquerano Servicios Legales Y Contables**.
 
-First, run the development server:
+Stack: **Next.js** · **TypeScript** · **Tailwind CSS** · despliegue en **Vercel** (subdominio gratuito, sin comprar dominio).
+
+## Desarrollo local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build de producción
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Editar contenido
 
-To learn more about Next.js, take a look at the following resources:
+Todo el texto y los datos de contacto están en:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`src/content/site.ts`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Activar contacto (WhatsApp, teléfono, correo, dirección)
 
-## Deploy on Vercel
+Edita `site.contact` y pon `enabled: true` con el valor real:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```ts
+whatsapp: { value: "50312345678", enabled: true },
+phone: { value: "+503 1234-5678", enabled: true },
+email: { value: "contacto@ejemplo.com", enabled: true },
+address: { value: "Tu dirección completa", enabled: true },
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Foto profesional (opcional)
+
+1. Guarda la imagen en `public/francisco.jpg`
+2. En `src/components/Hero.tsx`, cambia `const showPhoto = false` a `true`
+
+## Desplegar en Vercel (gratis, sin dominio propio)
+
+1. Sube el proyecto a un repositorio en **GitHub** (público o privado).
+2. Entra en [vercel.com](https://vercel.com) e inicia sesión (puedes usar tu cuenta de GitHub).
+3. **Add New Project** → importa el repositorio.
+4. Vercel detecta **Next.js** automáticamente. Pulsa **Deploy**.
+5. Obtendrás una URL como: `https://francisco-cortez.vercel.app`
+
+Cada `git push` a la rama principal vuelve a desplegar el sitio.
+
+### Cambiar el subdominio
+
+En el proyecto de Vercel: **Settings → Domains** y edita el dominio `.vercel.app`.
+
+### Dominio propio (más adelante)
+
+En **Settings → Domains** puedes añadir un dominio que ya hayas comprado. No hace falta cambiar el código.
+
+## Estructura
+
+```
+src/
+├── app/           # layout, página principal, estilos globales
+├── components/    # Header, Hero, About, Services, Trust, Contact, Footer
+└── content/
+    └── site.ts    # textos y configuración
+```
+
+## Licencia
+
+Proyecto privado — Cortez Vaquerano Servicios Legales Y Contables.
