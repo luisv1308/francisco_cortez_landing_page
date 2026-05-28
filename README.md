@@ -1,6 +1,6 @@
 # Landing — Francisco Cortez
 
-Landing page profesional para **Francisco Rene Cortez Vaquerano**, abogado penalista y notario, y **Cortez Vaquerano Servicios Legales Y Contables**.
+Landing page profesional para **Francisco Rene Cortez Vaquerano**, abogado penalista, y **Cortez Vaquerano Servicios Legales Y Contables**.
 
 Stack: **Next.js** · **TypeScript** · **Tailwind CSS** · despliegue en **Vercel** (subdominio gratuito, sin comprar dominio).
 

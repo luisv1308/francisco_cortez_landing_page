@@ -7,15 +7,15 @@ export type ContactField = {
 export const site = {
   name: "Francisco Rene Cortez Vaquerano",
   shortName: "Francisco Cortez",
-  title: "Abogado, Penalista y Notario",
+  title: "Abogado y Penalista",
   firm: "Cortez Vaquerano Servicios Legales Y Contables",
   tagline: "Está a tu servicio",
   heroDescription:
-    "Asesoría legal y contable integral desde las oficinas de Cortez Vaquerano. Penalista, notario y fundador de un bufete que acompaña tus trámites con claridad y compromiso.",
+    "Asesoría legal y contable integral desde las oficinas de Cortez Vaquerano. Abogado penalista y fundador de un bufete que acompaña tus trámites con claridad y compromiso.",
   about: {
     heading: "Quién soy",
     paragraphs: [
-      "Soy Francisco Rene Cortez Vaquerano, abogado penalista y notario, fundador de Cortez Vaquerano Servicios Legales Y Contables.",
+      "Soy Francisco Rene Cortez Vaquerano, abogado penalista, fundador de Cortez Vaquerano Servicios Legales Y Contables.",
       "Desde nuestras oficinas ofrecemos un enfoque integrado: derecho y contabilidad en un mismo lugar, para que tus trámites legales, empresariales y fiscales avancen con orden y confianza.",
       "Estoy a tu servicio para orientarte, elaborar documentos y representarte en los procesos que requieras.",
     ],
@@ -63,7 +63,7 @@ export const site = {
       {
         title: "Compromiso profesional",
         description:
-          "Penalista y notario con experiencia en el ejercicio del derecho y servicios notariales.",
+          "Abogado penalista con experiencia en el ejercicio del derecho y la defensa de sus clientes.",
       },
     ],
   },
@@ -85,9 +85,9 @@ export const site = {
     address: { value: "", enabled: false } as ContactField,
   },
   seo: {
-    title: "Francisco Cortez — Abogado Penalista y Notario",
+    title: "Francisco Cortez — Abogado Penalista",
     description:
-      "Francisco Rene Cortez Vaquerano. Abogado, penalista y notario. Servicios legales y contables en Cortez Vaquerano Servicios Legales Y Contables.",
+      "Francisco Rene Cortez Vaquerano. Abogado y penalista. Servicios legales y contables en Cortez Vaquerano Servicios Legales Y Contables.",
   },
 } as const;
 
