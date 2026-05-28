@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 import { site } from "@/content/site";
 
@@ -33,9 +34,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`${dmSans.variable} ${cormorant.variable} scroll-smooth`}>
-      <body className="min-h-screen bg-slate-950 font-sans text-slate-100 antialiased">
-        {children}
+    <html
+      lang="es"
+      className={`${dmSans.variable} ${cormorant.variable} scroll-smooth`}
+      suppressHydrationWarning
+    >
+      <body className="min-h-screen bg-slate-950 font-sans text-slate-100 antialiased light:bg-slate-50 light:text-slate-900">
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );

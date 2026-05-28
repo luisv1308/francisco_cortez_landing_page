@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant light (&:where(html.light, html.light *));
+
 :root {
   --background: #020617;
   --foreground: #f1f5f9;
@@ -30,4 +32,9 @@ body {
 ::selection {
   background-color: rgb(245 158 11 / 0.35);
   color: #fff;
+}
+
+html.light ::selection {
+  background-color: rgb(245 158 11 / 0.25);
+  color: #0f172a;
 }

@@ -20,6 +20,15 @@ npm run build
 npm start
 ```
 
+## Comparar versión clara / oscura (temporal)
+
+En el header hay un botón **Versión clara** / **Versión oscura** para que el cliente elija el diseño. Cuando decidan, elimina:
+
+- `src/components/ThemeProvider.tsx`
+- `src/components/ThemeToggle.tsx`
+- Las clases `light:*` en componentes y `@custom-variant light` en `globals.css`
+- El `ThemeProvider` del `layout.tsx` y el toggle del `Header.tsx`
+
 ## Editar contenido
 
 Todo el texto y los datos de contacto están en:
