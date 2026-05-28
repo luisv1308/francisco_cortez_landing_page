@@ -27,21 +27,21 @@ export function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "border-b border-white/10 bg-slate-950/90 backdrop-blur-md light:border-slate-200 light:bg-white/90"
+          ? "border-b border-white/10 bg-slate-950/90 backdrop-blur-md theme-light:border-slate-200 theme-light:bg-white/90"
           : "bg-transparent"
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#inicio"
-          className="group flex items-center gap-2 text-slate-100 light:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
+          className="group flex items-center gap-2 text-slate-100 theme-light:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-amber-500/30 bg-amber-500/10 text-amber-400 transition group-hover:border-amber-500/50">
             <Scale className="h-5 w-5" aria-hidden />
           </span>
           <span className="hidden font-serif text-lg leading-tight sm:block">
             <span className="block text-sm text-amber-400/90">{site.shortName}</span>
-            <span className="block text-xs text-slate-400 light:text-slate-600">Servicios Legales</span>
+            <span className="block text-xs text-slate-400 theme-light:text-slate-600">Servicios Legales</span>
           </span>
         </a>
 
@@ -50,7 +50,7 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm text-slate-300 light:text-slate-600 transition hover:text-amber-400 light:hover:text-amber-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-500"
+              className="text-sm text-slate-300 theme-light:text-slate-600 transition hover:text-amber-400 theme-light:hover:text-amber-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-500"
             >
               {item.label}
             </a>
@@ -71,7 +71,7 @@ export function Header() {
           <ThemeToggle />
         <button
           type="button"
-          className="inline-flex items-center justify-center rounded-lg p-2 text-slate-200 light:text-slate-700 hover:bg-white/5 light:hover:bg-slate-200/80"
+          className="inline-flex items-center justify-center rounded-lg p-2 text-slate-200 theme-light:text-slate-700 hover:bg-white/5 theme-light:hover:bg-slate-200/80"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Cerrar menú" : "Abrir menú"}
@@ -85,7 +85,7 @@ export function Header() {
       {open && (
         <nav
           id="mobile-menu"
-          className="border-t border-white/10 bg-slate-950 px-4 py-4 light:border-slate-200 light:bg-white md:hidden"
+          className="border-t border-white/10 bg-slate-950 px-4 py-4 theme-light:border-slate-200 theme-light:bg-white md:hidden"
           aria-label="Móvil"
         >
           <ul className="flex flex-col gap-1">
@@ -93,7 +93,7 @@ export function Header() {
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="block rounded-lg px-3 py-3 text-slate-200 light:text-slate-800 hover:bg-white/5 light:hover:bg-slate-100 hover:text-amber-400"
+                  className="block rounded-lg px-3 py-3 text-slate-200 theme-light:text-slate-800 hover:bg-white/5 theme-light:hover:bg-slate-100 hover:text-amber-400"
                   onClick={() => setOpen(false)}
                 >
                   {item.label}

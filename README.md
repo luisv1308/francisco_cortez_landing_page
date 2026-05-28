@@ -26,7 +26,7 @@ En el header hay un botón **Versión clara** / **Versión oscura** para que el 
 
 - `src/components/ThemeProvider.tsx`
 - `src/components/ThemeToggle.tsx`
-- Las clases `light:*` en componentes y `@custom-variant light` en `globals.css`
+- Las clases `theme-light:*` en componentes y `@custom-variant theme-light` en `globals.css`
 - El `ThemeProvider` del `layout.tsx` y el toggle del `Header.tsx`
 
 ## Editar contenido

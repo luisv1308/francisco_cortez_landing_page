@@ -29,9 +29,9 @@ const contactItems = [
 ];
 
 const cardBaseClassName =
-  "rounded-2xl border border-white/10 bg-slate-900/80 p-6 light:border-slate-200 light:bg-white light:shadow-sm";
+  "rounded-2xl border border-white/10 bg-slate-900/80 p-6 theme-light:border-slate-200 theme-light:bg-white theme-light:shadow-sm";
 
-const cardLinkClassName = `${cardBaseClassName} transition hover:border-amber-500/30 hover:bg-slate-900 light:hover:border-amber-500/40 light:hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500`;
+const cardLinkClassName = `${cardBaseClassName} transition hover:border-amber-500/30 hover:bg-slate-900 theme-light:hover:border-amber-500/40 theme-light:hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500`;
 
 export function Contact() {
   const { contact } = site;
@@ -45,10 +45,10 @@ export function Contact() {
     <section id="contacto" className="py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="font-serif text-3xl font-semibold text-slate-50 light:text-slate-900 sm:text-4xl">
+          <h2 className="font-serif text-3xl font-semibold text-slate-50 theme-light:text-slate-900 sm:text-4xl">
             {contact.heading}
           </h2>
-          <p className="mt-4 text-lg text-slate-400 light:text-slate-600">{contact.description}</p>
+          <p className="mt-4 text-lg text-slate-400 theme-light:text-slate-600">{contact.description}</p>
         </div>
 
         {enabledItems.length > 0 ? (
@@ -58,13 +58,13 @@ export function Contact() {
               const Icon = item.icon;
               const content = (
                 <>
-                  <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-amber-500/15 text-amber-400 light:text-amber-700">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-amber-500/15 text-amber-400 theme-light:text-amber-700">
                     <Icon className="h-5 w-5" aria-hidden />
                   </span>
-                  <span className="mt-4 block text-xs font-medium uppercase tracking-wider text-slate-500 light:text-slate-500">
+                  <span className="mt-4 block text-xs font-medium uppercase tracking-wider text-slate-500 theme-light:text-slate-500">
                     {item.label}
                   </span>
-                  <span className="mt-1 block text-slate-200 light:text-slate-800">{field.value}</span>
+                  <span className="mt-1 block text-slate-200 theme-light:text-slate-800">{field.value}</span>
                 </>
               );
 
@@ -92,8 +92,8 @@ export function Contact() {
             })}
           </div>
         ) : (
-          <div className="mx-auto mt-14 max-w-xl rounded-2xl border border-dashed border-white/15 bg-slate-900/50 px-6 py-10 text-center light:border-slate-300 light:bg-white">
-            <p className="text-slate-400 light:text-slate-600">{contact.placeholderMessage}</p>
+          <div className="mx-auto mt-14 max-w-xl rounded-2xl border border-dashed border-white/15 bg-slate-900/50 px-6 py-10 text-center theme-light:border-slate-300 theme-light:bg-white">
+            <p className="text-slate-400 theme-light:text-slate-600">{contact.placeholderMessage}</p>
           </div>
         )}
 

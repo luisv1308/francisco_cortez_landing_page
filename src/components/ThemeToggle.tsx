@@ -15,7 +15,7 @@ export function ThemeToggle({ className = "" }: ThemeToggleProps) {
     <button
       type="button"
       onClick={toggleTheme}
-      className={`inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-amber-500/40 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 light:border-slate-300 light:bg-slate-100 light:text-slate-700 light:hover:border-amber-500/50 light:hover:bg-slate-200 sm:px-4 sm:text-sm ${className}`}
+      className={`inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-amber-500/40 hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 theme-light:border-slate-300 theme-light:bg-slate-100 theme-light:text-slate-700 theme-light:hover:border-amber-500/50 theme-light:hover:bg-slate-200 sm:px-4 sm:text-sm ${className}`}
       aria-label={isLight ? "Ver versión oscura" : "Ver versión clara"}
       title="Comparar diseño (temporal)"
     >

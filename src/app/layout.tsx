@@ -39,7 +39,7 @@ export default function RootLayout({
       className={`${dmSans.variable} ${cormorant.variable} scroll-smooth`}
       suppressHydrationWarning
     >
-      <body className="min-h-screen bg-slate-950 font-sans text-slate-100 antialiased light:bg-slate-50 light:text-slate-900">
+      <body className="min-h-screen bg-slate-950 font-sans text-slate-100 antialiased theme-light:bg-slate-50 theme-light:text-slate-900">
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
